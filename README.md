@@ -1,5 +1,16 @@
-# 💫 About Me:
-## 👋 About Me<br><br>I'm a software developer focused on building **clean, scalable, and reliable applications**.<br><br>I enjoy turning complex problems into simple, efficient solutions and continuously improving my understanding of **software engineering, backend development, and system design**.<br><br>### 💻 What I Work With<br><br>- **Languages:** Java, JavaScript, SQL<br>- **Core:** Data Structures & Algorithms, OOP, Problem Solving<br>- **Backend:** REST APIs, Server-side Development<br>- **Web:** HTML, CSS, JavaScript<br>- **Database:** SQL & Database Design<br>- **Engineering:** Clean Code, Design Principles, Scalability<br><br>### 🚀 Currently<br><br>- Strengthening my **Java & DSA** skills<br>- Building practical software projects<br>- Learning **backend architecture & system design**<br>- Exploring better ways to write maintainable and production-ready code<br><br>### 🎯 Engineering Mindset<br><br>> Build it. Understand it. Improve it.<br><br>I care about writing software that is **simple, efficient, maintainable, and built to scale**.<br><br>📌 Always learning. Always building. Always improving.
+## 👋 About Me
+
+I’m a **Software Developer** with a focus on building **full-stack web applications using the MERN stack**.
+
+I enjoy taking an idea or problem and turning it into a complete application — from designing the user interface and building APIs to working with databases and connecting everything together.
+
+I primarily work with the **MERN stack** and use **Java for programming and problem solving**. I’m also interested in **system design** and understanding how applications can be structured to scale.
+
+Currently, I’m **learning DevOps** to better understand how software moves from development to deployment, while also exploring **cybersecurity and ethical hacking** as a long-term area of interest.
+
+I believe good software should not only work well, but should also be **easy to use, useful, and thoughtfully built**.
+
+**Learning through building. Improving through practice.**
 
 
 ## 🌐 Socials:
