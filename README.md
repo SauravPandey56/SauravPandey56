@@ -1,12 +1,73 @@
-## 👋 About Me
+👋 Hey, I'm Saurav Pandey
 
-I’m a **Software Developer** with a focus on building **full-stack web applications using the MERN stack**.
+Software Engineer | Full Stack Developer | MERN Stack
 
-I enjoy taking an idea or problem and turning it into a complete application — from designing the user interface and building APIs to working with databases and connecting everything together.
+I'm a Software Engineer focused on building full-stack web applications and real-world software products using the MERN stack.
 
-I primarily work with the **MERN stack** and use **Java for programming and problem solving**. I’m also interested in **system design** and understanding how applications can be structured to scale.
+I enjoy transforming ideas into functional applications — from crafting user interfaces and developing REST APIs to database design, backend architecture, deployment, and maintenance.
 
-Currently, I’m **learning DevOps** to better understand how software moves from development to deployment, while also exploring **cybersecurity and ethical hacking** as a long-term area of interest.
+I have experience building web and mobile applications, both independently and collaboratively, with a focus on writing maintainable code and delivering practical solutions.
+
+Currently, I'm working as a Full Stack Developer Intern at Virtual Hunt Global Services, gaining hands-on experience in professional software development. Alongside this, I'm responsible for the full-stack development and ongoing technical maintenance of an e-commerce platform for Nyuta Elite Snacks.
+
+💼 Current Experience
+
+Full Stack Developer Intern
+
+Virtual Hunt Global Services
+
+Joined as a Full Stack Developer Intern.
+
+Working across frontend and backend development.
+
+Contributing to professional software development workflows.
+
+Gaining hands-on experience with application development and implementation.
+
+Full Stack Developer
+
+Nyuta Elite Snacks
+
+Developing and maintaining a live e-commerce platform for a Makhana-based business.
+
+Handling end-to-end frontend and backend development.
+
+Working on e-commerce functionality and integrations.
+
+Managing deployment, maintenance, and ongoing technical improvements.
+
+Taking responsibility for the overall technical development of the platform.
+
+🌐 Live Website: nyutaelite.com
+💻 GitHub Organization: nyutaelit-snacks
+
+🚀 Projects I've Built
+
+1. QuizSphere
+
+MERN Stack | Quiz & Examination Application
+
+A full-stack quiz application featuring quiz management, examination workflows, and role-based functionality.
+
+2. Talent Orbit
+
+MERN Stack | Job Portal
+
+A job portal application designed to connect job seekers and opportunities through a web-based platform.
+
+3. Zipln
+
+URL Shortener | Team Project
+
+A collaboratively developed URL shortening application, deployed and hosted on Vercel.
+
+🌐 Live Demo: zipln.vercel.app
+
+4. WiShare
+
+Mobile Application | Team Project
+
+A mobile application developed collaboratively for local file sharing and device-to-device file transfer.
 
 I believe good software should not only work well, but should also be **easy to use, useful, and thoughtfully built**.
 
