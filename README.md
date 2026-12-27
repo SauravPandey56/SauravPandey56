@@ -42,35 +42,74 @@ Currently, I'm working as a **Full Stack Developer Intern at Virtual Hunt Global
 ## 🚀 Projects I've Built
 
 ### 1. QuizSphere
+**MERN Stack | Quiz & Examination Platform**
 
-**MERN Stack | Quiz & Examination Application**
+A full-stack quiz and examination platform designed for candidates, examiners, and administrators to manage and conduct online assessments efficiently.
 
-A full-stack quiz application featuring quiz management, examination workflows, and role-based functionality.
+- Role-based authentication and dashboards.
+- Quiz creation and question management.
+- Interactive examination experience.
+- Exam management and submission workflows.
+- Performance tracking and result analytics.
 
-### 2. Talent Orbit
+🌐 **Live Demo:** [QuizSphere](https://quizsphere-saurav.vercel.app/login)
 
+### 2. TalentOrbit
 **MERN Stack | Job Portal**
 
-A job portal application designed to connect job seekers and opportunities through a web-based platform.
+A full-stack job portal designed to connect job seekers, recruiters, and administrators through a streamlined recruitment platform.
 
-### 3. Zipln
+- Job listings and application management.
+- Candidate and recruiter workflows.
+- Role-based authentication and access control.
+- Dedicated dashboards for different user roles.
+- Recruitment management and application tracking.
 
-**URL Shortener | Team Project**
+🌐 **Live Demo:** [TalentOrbit](https://talentorbit-saurav.vercel.app/)
 
-A collaboratively developed URL shortening application, deployed and hosted on Vercel.
+### 3. PaySync
+**MERN Stack | Payment Webhook & Reconciliation Platform**
 
-🌐 **Live Demo:** [zipln.vercel.app](https://zipln.vercel.app/)
+A payment infrastructure platform designed to help businesses manage payment gateway webhooks and simplify payment reconciliation.
 
-### 4. WiShare
+- Payment webhook management.
+- Duplicate and missed webhook handling.
+- Payment transaction tracking.
+- Gateway settlement reconciliation.
+- Refund and payment mismatch detection.
 
+### 4. PakkaBill
+**MERN Stack | GST Invoice Generator SaaS**
+
+A GST invoice generation platform designed to simplify billing and business invoicing for Indian businesses.
+
+- GST-compliant invoice generation.
+- Automated tax calculations.
+- Invoice and customer management.
+- PDF invoice generation and downloads.
+- Business-oriented billing tools.
+
+### 5. ZipIn
+**MERN Stack | URL Shortener | Team Project**
+
+A collaborative URL shortening application built to convert long URLs into shorter, shareable links.
+
+- Short URL generation.
+- Simplified link sharing.
+- Clean and user-friendly interface.
+- Collaborative team development.
+
+🌐 **Live Demo:** [ZipIn](https://zipin.vercel.app/)
+
+### 6. WiShare
 **Mobile Application | Team Project**
 
 A mobile application developed collaboratively for local file sharing and device-to-device file transfer.
 
-
-I believe good software should not only work well, but should also be **easy to use, useful, and thoughtfully built**.
-
-**Learning through building. Improving through practice.**
+- Local file sharing.
+- Device-to-device file transfer.
+- Mobile-focused user experience.
+- Collaborative application development.
 
 
 ## 🌐 Socials:
