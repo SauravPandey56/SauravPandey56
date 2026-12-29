@@ -26,7 +26,7 @@ Currently, I'm working as a **Full Stack Developer Intern at Virtual Hunt Global
 
 ### Full Stack Developer
 
-[**Nyuta Elite Snacks**](https://github.com/nyutaelit-snacks)
+
 
 - Developing and maintaining a live e-commerce platform for a Makhana-based business.
 - Handling end-to-end frontend and backend development.
@@ -35,7 +35,7 @@ Currently, I'm working as a **Full Stack Developer Intern at Virtual Hunt Global
 - Taking responsibility for the overall technical development of the platform.
 
 🌐 **Live Website:** [nyutaelite.com](https://nyutaelite.com/)  
-💻 **GitHub Organization:** [nyutaelit-snacks](https://github.com/nyutaelit-snacks)
+💻 **GitHub Organization:** [nyutaelit-snacks]
 
 ---
 
